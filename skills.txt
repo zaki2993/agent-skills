@@ -13,14 +13,6 @@ alirezarezvani/claude-skills         universal-scraping-architect
 affaan-m/everything-claude-code      deep-research
 affaan-m/everything-claude-code      data-scraper-agent
 
-JuliusBrussee/caveman                caveman
-JuliusBrussee/caveman                cavecrew
-JuliusBrussee/caveman                caveman-commit
-JuliusBrussee/caveman                caveman-compress
-JuliusBrussee/caveman                caveman-help
-JuliusBrussee/caveman                caveman-review
-JuliusBrussee/caveman                caveman-stats
-
 phuryn/product-engineering           beachhead-segment
 phuryn/product-engineering           competitor-analysis
 phuryn/product-engineering           growth-loops

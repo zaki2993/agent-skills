@@ -39,6 +39,11 @@ link_rules() {
 link_rules "$HOME/.claude/CLAUDE.md"   # Claude Code
 link_rules "$HOME/.codex/AGENTS.md"    # Codex
 link_rules "$HOME/.gemini/AGENTS.md"   # Antigravity CLI (agy)
+for dir in "$HOME/.t3/userdata/providers/antigravity"/*; do
+  [ -d "$dir" ] || continue
+  link_rules "$dir/AGENTS.md"
+  link_rules "$dir/config/AGENTS.md"
+done
 
 # OpenCode: ~/.config/opencode/AGENTS.md is often owned by plugins,
 # so load our file through the "instructions" setting instead.
