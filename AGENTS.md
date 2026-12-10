@@ -22,6 +22,7 @@
 - Don't add new dependencies without asking.
 - After changes, run the build/tests and tell me the real result. Never say it works if you didn't check.
 - If something fails twice, stop and tell me what's wrong instead of trying random fixes.
+- If i tell you to use a model via t3 code and did not specify the effort run it on high by default
 
 ## Code style
 - Write simple, readable code over clever code.

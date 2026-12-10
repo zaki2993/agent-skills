@@ -21,3 +21,9 @@ phuryn/product-engineering           propose
 phuryn/product-engineering           start-here
 phuryn/product-engineering           value-curve
 phuryn/product-engineering           value-proposition
+
+t3dotgg/tstack                       full-stop
+t3dotgg/tstack                       full-send
+t3dotgg/tstack                       sol-loop
+t3dotgg/tstack                       file-pr
+t3dotgg/tstack                       babysit-pr
